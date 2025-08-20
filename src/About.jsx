@@ -1,10 +1,15 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import './About.css';
 import { FaCheckCircle } from 'react-icons/fa';
-import { useNavigate } from 'react-router-dom'; // ✅ Import
+import { useNavigate } from 'react-router-dom'; 
 
 const About = () => {
-  const navigate = useNavigate(); // ✅ Initialize
+  const navigate = useNavigate(); 
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "instant" // change to "smooth" for animation
+    });
 
   return (
     <div className="travel-section">
@@ -13,7 +18,7 @@ const About = () => {
       </div>
 
       <div className="travel-content">
-        <button onClick={() => navigate("/ab")}>About Us</button> {/* ✅ lowercase route */}
+        <button onClick={() => navigate("/ab")}>About Us</button>
         <h1>Your Journey, Our Passion</h1>
         <p>
           We believe that travel is more than just visiting new places; it's about creating memories,

@@ -126,5 +126,65 @@
     max-width: 200px;
   }
 }
+/* Reset for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page container */
+.page-container {
+  max-width: 1200px;   /* all pages same width */
+  margin: 0 auto;      /* center horizontally */
+  padding: 20px;       /* spacing inside */
+  width: 100%;         /* responsive */
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full width sections (navbar, hero, footer) */
+.full-width {
+  width: 100%;
+}
+
+/* Page container (for content pages) */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Navbar styling */
+.Navbar {
+  background: #004080;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Hero section styling */
+.HeroSection {
+  background: url("/images/hero-bg.jpg") no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* Footer */
+.Footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
 
 

@@ -1,8 +1,10 @@
 import React from 'react';
-import { FaPhoneAlt, FaEnvelope, FaArrowUp, FaArrowDown } from 'react-icons/fa';
+import { FaPhoneAlt, FaEnvelope, FaArrowUp } from 'react-icons/fa';
 
 const Footer = () => {
   return (
+
+    
     <footer style={{ backgroundColor: "#181717", color: '#fff', padding: '40px 20px', fontFamily: 'Georgia, serif' }}>
       <div style={{ display: 'flex', justifyContent: 'space-around', flexWrap: 'wrap' }}>
 
@@ -47,10 +49,10 @@ const Footer = () => {
         <div>
           <h3 style={{ marginBottom: '15px', color: '#fff' }}>Follow Us</h3>
           <ul style={{ listStyle: 'none', padding: 0, color: '#ccc' }}>
-            <li>Instagram</li>
-            <li>Twitter</li>
-            <li>LinkedIn</li>
-            <li>Facebook</li>
+            <li><a href="https://www.instagram.com">Instagram</a></li>
+            <li><a href="https://www.twitter.com">Twitter</a></li>
+            <li><a href="https://www.linkedin.com">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com">Facebook</a></li>
           </ul>
         </div>
       </div>

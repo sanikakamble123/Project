@@ -1,7 +1,7 @@
 import React from 'react';
-import './PackagesSection.css';
+import './1.css';
 
-function PackagesSection() {
+function Sample() {
   return (
     <section className="packages-section" id="packages">
       <p className="subheading">POPULAR DESTINATIONS</p>
@@ -42,4 +42,4 @@ function PackagesSection() {
   );
 }
 
-export default PackagesSection;
+export default Sample;

@@ -1,6 +1,9 @@
+import "./Packages.css";
 import React from "react";
 import { useNavigate } from 'react-router-dom';
-import "./Packages.css";
+import Rating from "./Rating";
+import { FaPlane } from "react-icons/fa";
+
 
 const packagesData = [
   {
@@ -72,7 +75,7 @@ const Packages = () => {
     
 
     <div className="packages-container">
-      <header class="a">Discover Your Perfect Adventure</header>
+      <h class="a">Discover Your Perfect Adventure</h>
       {packagesData.map((pkg) => (
         <div className="package-card" key={pkg.id}>
           
@@ -82,23 +85,26 @@ const Packages = () => {
             <h3>{pkg.title}</h3>
             <p className="duration">{pkg.duration}</p>
             <div className="icons">
-              <span>🏨Hotel</span>
-              <span>  🚗car</span>
-              <span>  ⚓Cruises</span>
-              <span>  ✈️Flat</span>
+              <span><button style={{backgroundColor:"gold"}} onClick={() => navigate("/HotelBooking")}> 🏨Hotel</button></span>  
+                
+              <span><button style={{backgroundColor:"gold"}}  onClick={() => navigate("/BusBooking")}>  🚌Bus</button></span>
+              <br/>
+              <span><button style={{backgroundColor:"gold"}} onClick={() => navigate("/Ship")}>⚓Cruises</button></span>
+              <span><button style={{backgroundColor:"gold"}} onClick={() => navigate("/Aroplane")}>✈️Flight</button></span>
             </div>
             <div className="price">{pkg.price}</div>
-            <div className="rating">
-              <h3>{"★".repeat(pkg.rating)}{"☆".repeat(5 - pkg.rating)}</h3>
-            </div>
+            <Rating max={5}
+              onRatingChange={(value) => console.log(`You rated ${pkg.title} ${value} stars`)}
+            />
             
             <h3 className="note">{pkg.note}</h3>
-            <button onClick={() => navigate("/Book")}>Book</button>
+            <button style={{backgroundColor:"orangered"}}  onClick={() => navigate("/Book")}>Book</button>
             
           </div>
         </div>
       
       ))}
+      <br/><br/><br/><br/>
     </div>
     
   );
