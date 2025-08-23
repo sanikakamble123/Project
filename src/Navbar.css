@@ -1,4 +1,4 @@
-/* Navbar container */
+
 .navbar {
   width: 100%;
   max-width: 1300px; 
@@ -18,7 +18,7 @@
   backdrop-filter: blur(6px); /* Glass effect */
 }
 
-/* Logo text */
+
 .logo {
   font-size: 1.8rem;
   color: white;
@@ -26,7 +26,7 @@
   letter-spacing: 2px;
 }
 
-/* Links */
+
 .nav-links {
   list-style: none;
   display: flex;
@@ -45,7 +45,7 @@
   color: orange;
 }
 
-/* Plan Trip Button */
+
 .plan-btn {
   background-color: orange;
   border: none;
@@ -61,8 +61,8 @@
   background-color: darkorange;
 }
 .nav-links li a.active {
-  color: orange;          /* Active link color */
-  font-weight: bold;       /* Optional: make it stand out */
-  border-bottom: 2px solid orange; /* Optional underline effect */
+  color: orange;         
+  font-weight: bold;     
+  border-bottom: 2px solid orange; 
 }
 

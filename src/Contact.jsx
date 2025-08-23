@@ -21,7 +21,7 @@ function Contact() {
 
   return (
     <div className="contact-container">
-      {/* Left - Contact Info */}
+     
       <div className="contact-info">
         <h2>Contact Us</h2>
         <p>We’d love to hear from you! Reach out to us with your questions, feedback, or booking inquiries.</p>
@@ -40,7 +40,7 @@ function Contact() {
         </div>
       </div>
 
-      {/* Right - Contact Form */}
+    
       <div className="contact-form">
         <form onSubmit={handleSubmit}>
           <input

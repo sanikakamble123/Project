@@ -1,98 +1,51 @@
+// frontend/src/Book.jsx
 import React, { useState } from "react";
 import "./Book.css";
 
 const Book = () => {
   const [formData, setFormData] = useState({
-    name: "",
+    full_name: "",
     email: "",
     phone: "",
     destination: "",
-    date: "",
-    message: ""
+    booking_date: "",
+    special_request: "",
+    message: "",
   });
 
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setFormData({ ...formData, [name]: value });
-  };
+  const handleChange = (e) =>
+    setFormData({ ...formData, [e.target.name]: e.target.value });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-
-    // Show alert with submitted data
-    alert(
-      `Booking Details:\n\n` +
-      `Name: ${formData.name}\n` +
-      `Email: ${formData.email}\n` +
-      `Phone: ${formData.phone}\n` +
-      `Destination: ${formData.destination}\n` +
-      `Date: ${formData.date}\n` +
-      `Message: ${formData.message}`
-    );
-
-    // Clear form after submit
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      destination: "",
-      date: "",
-      message: ""
-    });
+    try {
+      const res = await fetch("http://localhost:7000/bookings", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const data = await res.json();
+      if (data.success) {
+        window.location.href = "http://localhost:7000/all-bookings"; // redirect
+      }
+    } catch (err) {
+      console.error("Submit booking error:", err);
+    }
   };
 
   return (
-    <div className="book-bg">
+    <div className="book-page">
       <div className="book-container">
-        <h2>Book Your Trip</h2>
-        <form onSubmit={handleSubmit} className="book-form">
-          <input
-            type="text"
-            name="name"
-            placeholder="Enter Name"
-            value={formData.name}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="email"
-            name="email"
-            placeholder="Enter Email"
-            value={formData.email}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="tel"
-            name="phone"
-            placeholder="Enter Phone"
-            value={formData.phone}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="text"
-            name="destination"
-            placeholder="Enter Destination"
-            value={formData.destination}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="date"
-            name="date"
-            value={formData.date}
-            onChange={handleChange}
-            required
-          />
-          <textarea
-            name="message"
-            placeholder="Enter Message"
-            value={formData.message}
-            onChange={handleChange}
-          ></textarea>
-
-          <button type="submit">Submit</button>
+        <h2>Book Your Slot</h2>
+        <form className="book-form" onSubmit={handleSubmit}>
+          <input name="full_name" value={formData.full_name} onChange={handleChange} placeholder="Full Name" required />
+          <input name="email" value={formData.email} onChange={handleChange} placeholder="Email" required />
+          <input name="phone" value={formData.phone} onChange={handleChange} placeholder="Phone" />
+          <input name="destination" value={formData.destination} onChange={handleChange} placeholder="Destination" required />
+          <input type="date" name="booking_date" value={formData.booking_date} onChange={handleChange} required />
+          <input name="special_request" value={formData.special_request} onChange={handleChange} placeholder="Special Request" />
+          <textarea name="message" value={formData.message} onChange={handleChange} placeholder="Message" />
+          <button type="submit">Book Now</button>
         </form>
       </div>
     </div>

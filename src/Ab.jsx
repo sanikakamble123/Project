@@ -7,7 +7,7 @@ export default function AdventureAura() {
     <div className="about-container">
       <h1 className="title">Welcome to <span>Adventure Aura</span> — your gateway to unforgettable experiences!</h1>
         <div className="container">
-      {/* Left Side - Images */}
+    
       <div className="image-grid">
         <img src="/IMG/6.jpeg" alt="Travel 1" />
         <img src="/IMG/7.jpeg" alt="Travel 2" />

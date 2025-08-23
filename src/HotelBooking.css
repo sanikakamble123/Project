@@ -9,7 +9,7 @@
 
 }
 
-/* Booking form container */
+
 .hotel-booking {
   max-width: 420px;
   width: 100%;
@@ -32,7 +32,7 @@
   margin-bottom: 20px;
 }
 
-/* Form styling */
+
 .booking-form {
   display: flex;
   flex-direction: column;
@@ -55,7 +55,6 @@
   color: #333;
 }
 
-/* Button styling */
 .book-btn {
   width: 100%;
   background: orange;

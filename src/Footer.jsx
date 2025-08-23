@@ -9,7 +9,7 @@ const Footer = () => {
       <div style={{ display: 'flex', justifyContent: 'space-around', flexWrap: 'wrap' }}>
 
       
-        {/* Logo & About */}
+       
         <div>
 
           <div style={{ display: 'flex', alignItems: 'center' }}>

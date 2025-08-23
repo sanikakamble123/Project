@@ -1,7 +1,9 @@
 import React from 'react';
 import './HeroSection.css';
+import { useNavigate } from 'react-router-dom';
 
 const HeroSection = () => {
+    const navigate = useNavigate();
   return (
     <header className="hero">
       <div className="overlay"></div>
@@ -14,7 +16,7 @@ const HeroSection = () => {
           your travel dreams into unforgettable memories.
         </p>
         <div className="hero-buttons">
-          <button className="start-btn">Start Planning</button>
+          <button className="start-btn" onClick={() => navigate("/App")}>Start Planning</button>
         </div>
       </div>
     </header>

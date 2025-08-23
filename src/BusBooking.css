@@ -1,7 +1,7 @@
-/* Center the whole booking UI */
+
 .bus-booking {
   max-width: 400px;
-  margin: 50px auto; /* centers horizontally */
+  margin: 50px auto; 
   padding: 20px;
   background: #f9f9f9;
   border-radius: 15px;
@@ -11,7 +11,7 @@
   background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
 }
 
-/* Heading */
+
 .bus-booking h2 {
   font-size: 1.8rem;
   color: #333;
@@ -23,7 +23,7 @@
   margin-bottom: 15px;
 }
 
-/* Seats grid layout */
+
 .seats-grid {
   display: grid;
   grid-template-columns: repeat(4, 70px);
@@ -32,7 +32,7 @@
   margin-bottom: 20px;
 }
 
-/* Seat button styles */
+
 .seat {
   background: white;
   border: 2px solid #ccc;
@@ -58,13 +58,12 @@
   cursor: not-allowed;
 }
 
-/* Summary section */
+
 .summary p {
   margin: 5px 0;
   font-weight: bold;
 }
 
-/* Booking button */
 .book-btn {
   width: 100%;
   background: orange;

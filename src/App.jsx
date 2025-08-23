@@ -18,39 +18,43 @@ import ScrollTop from "./ScrollTop";
 import Sa from "./Sa";
 import Demo2 from "./Demo2";
 import HotelBooking from "./HotelBooking";
-
+import Admin from "./Admin"; 
 
 function App() {
   return (
      <BrowserRouter>
-      <ScrollTop /> 
+       <ScrollTop />
 
+      {/* Navbar and HeroSection always visible */}
        <Navbar />
-       <HeroSection />
+     <HeroSection />
 
-     <Routes>
-         <Route path="/Home" element={<Home />} />
-        <Route path="/About" element={<About />} />
-        <Route path="/Packages" element={<Packages />} />
+       <Routes>
+        <Route path="/Home" element={<Home />} />
+         <Route path="/About" element={<About />} />
+         <Route path="/Packages" element={<Packages />} />
          <Route path="/Contact" element={<Contact />} />
-        <Route path="/Trip" element={<Trip />} />
+       <Route path="/Trip" element={<Trip />} />
          <Route path="/Book" element={<Book />} />
          <Route path="/Ab" element={<Ab />} />
-         <Route path="/BusBooking" element={<BusBooking />} />
-         <Route path="/Ship" element={<Ship />} />
-         <Route path="/Aroplane" element={<Aroplane />} />
-         <Route path="/HotelBooking" element={<HotelBooking />} />
+        <Route path="/BusBooking" element={<BusBooking />} />
+      <Route path="/Ship" element={<Ship />} />
+       <Route path="/Aroplane" element={<Aroplane />} />
+        <Route path="/HotelBooking" element={<HotelBooking />} />
+         <Route path="/Demo2" element={<Demo2 />} />
+         <Route path="/admin" element={<Admin />} />
        </Routes>
 
-       <Hero />
-       <br/>
-       <Sa/>
-       <br/>
-       <Destination />
-       <br/>
+      <Hero />
+      <br />
+     <Sa />
+       <br />
+      <Destination />
+      <br />
        <Footer />
      </BrowserRouter>
-    
+ 
+   
   );
 }
 

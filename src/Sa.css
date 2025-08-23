@@ -2,7 +2,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color:rgb(235, 145, 160); /* Orange background */
+  background-color:rgb(235, 145, 160);
   padding: 50px;
   position: relative;
   overflow: hidden;
